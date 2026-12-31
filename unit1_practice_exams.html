@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Unit 1 Practice Exams</title><style>:root{--bg:#f4f5f3;--card:#fff;--ink:#1b2320;--mut:#5b6862;--line:#dde2de;--pri:#1d4e6b;--pri2:#143a50;--acc:#f58a3a;--ok:#1b7a3d;--okbg:#e6f4ea;--bad:#b3261e;--badbg:#fdeceb;--on:#fff;--chip:#eef1ee}
+@media(prefers-color-scheme:dark){:root{--bg:#121614;--card:#1b211f;--ink:#edf1ee;--mut:#9ba8a1;--line:#2c3631;--ok:#6fd08c;--okbg:#18301f;--bad:#ff8a80;--badbg:#3a1e1c;--chip:#242c28}}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+header{background:var(--pri);color:var(--on);padding:18px 16px 16px}
+header .in,main{max-width:680px;margin:0 auto}
+header h1{margin:0;font-size:1.35rem;line-height:1.2}header p{margin:4px 0 0;opacity:.85;font-size:.95rem}
+header .bar{height:4px;background:var(--acc);border-radius:2px;margin-top:12px;width:56px}
+main{padding:16px 16px 56px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin-bottom:14px}
+.card h2{margin:0 0 8px;font-size:1.15rem}
+.muted{color:var(--mut);font-size:.92rem}
+button,.btn{font:inherit;cursor:pointer;border-radius:10px;border:1px solid var(--line);background:var(--chip);color:var(--ink);padding:10px 16px;min-height:44px}
+button.pri{background:var(--pri);border-color:var(--pri);color:var(--on);font-weight:600}
+button.pri:disabled{opacity:.45;cursor:default}
+a.btn{display:inline-block;text-decoration:none}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+select,input[type=text]{font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 12px;min-height:44px;width:100%}
+select:focus,input:focus{outline:2px solid var(--pri);outline-offset:1px}
+.opt{display:flex;gap:10px;align-items:flex-start;padding:10px 12px;border:1px solid var(--line);border-radius:10px;margin-bottom:8px;cursor:pointer}
+.opt input{margin-top:4px}.opt.on{border-color:var(--pri);background:var(--chip)}
+.links a{display:block;padding:9px 0;border-bottom:1px solid var(--line);color:var(--pri);text-decoration:none;font-weight:600}
+@media(prefers-color-scheme:dark){.links a{color:var(--acc)}}
+.links a:last-child{border-bottom:0}
+.prog{display:flex;justify-content:space-between;font-size:.88rem;color:var(--mut);margin-bottom:6px}
+.pbar{height:6px;background:var(--line);border-radius:3px;overflow:hidden;margin-bottom:14px}.pbar i{display:block;height:100%;background:var(--pri)}
+.q h2{font-size:1.1rem;margin:0 0 8px}
+.q .intro{margin-bottom:12px}
+details.blk{border:1px solid var(--line);border-radius:10px;margin:10px 0;background:var(--bg)}
+details.blk summary{padding:10px 12px;cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center}
+.bwrap{padding:0 12px 12px}
+.vals{display:flex;flex-wrap:wrap;gap:4px 12px;max-height:210px;overflow:auto;font-variant-numeric:tabular-nums;font-size:.92rem;padding:6px 0}
+table.dt{border-collapse:collapse;font-size:.9rem;width:100%;margin:6px 0;display:block;overflow-x:auto}
+table.dt th,table.dt td{border:1px solid var(--line);padding:5px 8px;text-align:left;white-space:nowrap}
+table.dt th{background:var(--chip)}
+.copy{margin-top:6px;min-height:38px;padding:6px 12px;font-size:.9rem}
+.sec{margin:18px 0 6px;font-size:.78rem;letter-spacing:.06em;text-transform:uppercase;color:var(--pri);font-weight:700;border-top:1px solid var(--line);padding-top:12px}
+@media(prefers-color-scheme:dark){.sec{color:var(--acc)}}
+.it{padding:10px 0}
+.it .lab{display:block;margin-bottom:6px;font-weight:500}
+.it .ctl{display:flex;align-items:center;gap:6px}.it .ctl span{color:var(--mut)}
+.it.ok{background:var(--okbg);border-radius:10px;padding:10px}.it.bad{background:var(--badbg);border-radius:10px;padding:10px}
+.fb{margin-top:8px;font-size:.92rem}.fb b.ok{color:var(--ok)}.fb b.bad{color:var(--bad)}
+.fb .how{color:var(--mut);margin-top:3px}
+.score{font-weight:700;padding:12px;border-radius:10px;background:var(--chip);margin:12px 0}
+.nav{display:flex;gap:10px;margin-top:16px}.nav button{flex:1}
+table.res{width:100%;border-collapse:collapse;font-size:.95rem}table.res td,table.res th{padding:7px 4px;border-bottom:1px solid var(--line);text-align:left}
+.big{font-size:2rem;font-weight:800;color:var(--pri)}@media(prefers-color-scheme:dark){.big{color:var(--acc)}}
+.v-ref table{border-collapse:collapse;margin:8px 0;font-size:.92rem}.v-ref td,.v-ref th{border:1px solid var(--line);padding:5px 10px;text-align:center}
+footer{max-width:680px;margin:0 auto;padding:0 16px 32px;color:var(--mut);font-size:.82rem}
+
+.pick{display:block;text-decoration:none;color:inherit}.pick h2{color:var(--pri)}
+@media(prefers-color-scheme:dark){.pick h2{color:var(--acc)}}
+.go{display:inline-block;margin-top:8px;font-weight:600;color:var(--pri)}
+</style></head><body>
+<header><div class="in"><h1>Unit 1 Practice Exams</h1><p>QBA 2302 Business Statistics</p><div class="bar"></div></div></header>
+<main>
+<div class="card"><h2>Unit 1 formula sheet</h2><p class="muted" style="margin:0 0 10px">You can use this sheet and Excel on every exam below.</p><div class="row"><a class="btn pri" href="unit1_formula_sheet.pdf" download style="background:var(--pri);border-color:var(--pri);color:var(--on);font-weight:600">Download the formula sheet (PDF)</a><a class="btn" href="unit1_formula_sheet.pdf" target="_blank" rel="noopener">View it</a></div></div>
+<p class="muted" style="margin:0 4px 12px">Nine practice exams, each with its own data and 14 questions. They all cover the same Unit 1 skills, so pick any theme or do several.</p>
+<h2 style="margin:4px 4px 8px;font-size:1.05rem">Exams on the topics from class</h2>
+<div class="card"><a class="pick" href="unit1_practice_college.html"><h2>College Life</h2><p style="margin:0">Housing, study time, commutes and textbooks for college students. Variables, graphs, summary measures, frequency tables, the normal curve and box plots.</p><span class="go">Open the exam &rarr;</span></a><p style="margin:10px 0 0;font-size:.92rem"><a href="unit1_workbook_college.xlsx" download style="color:var(--pri);font-weight:600">Download the Excel workbook</a></p></div>
+<div class="card"><a class="pick" href="unit1_practice_soccer.html"><h2>Baylor Soccer</h2><p style="margin:0">Players, minutes, shots and training sessions for the soccer team. Variables, graphs, summary measures, frequency tables, the normal curve and box plots.</p><span class="go">Open the exam &rarr;</span></a><p style="margin:10px 0 0;font-size:.92rem"><a href="unit1_workbook_soccer.xlsx" download style="color:var(--pri);font-weight:600">Download the Excel workbook</a></p></div>
+<div class="card"><a class="pick" href="unit1_practice_basketball.html"><h2>Baylor Women's Basketball</h2><p style="margin:0">Players, points, minutes and free throws for the basketball team. Variables, graphs, summary measures, frequency tables, the normal curve and box plots.</p><span class="go">Open the exam &rarr;</span></a><p style="margin:10px 0 0;font-size:.92rem"><a href="unit1_workbook_basketball.xlsx" download style="color:var(--pri);font-weight:600">Download the Excel workbook</a></p></div>
+<div class="card"><a class="pick" href="unit1_practice_coffee.html"><h2>The Artisan Roast</h2><p style="margin:0">Drinks, order totals and wait times at a coffee shop. Variables, graphs, summary measures, frequency tables, the normal curve and box plots.</p><span class="go">Open the exam &rarr;</span></a><p style="margin:10px 0 0;font-size:.92rem"><a href="unit1_workbook_coffee.xlsx" download style="color:var(--pri);font-weight:600">Download the Excel workbook</a></p></div>
+<div class="card"><a class="pick" href="unit1_practice_marathon.html"><h2>Marathon Training</h2><p style="margin:0">Training runs, distances, paces and heart rates. Variables, graphs, summary measures, frequency tables, the normal curve and box plots.</p><span class="go">Open the exam &rarr;</span></a><p style="margin:10px 0 0;font-size:.92rem"><a href="unit1_workbook_marathon.xlsx" download style="color:var(--pri);font-weight:600">Download the Excel workbook</a></p></div>
+<h2 style="margin:22px 4px 8px;font-size:1.05rem">More practice exams</h2>
+<div class="card"><a class="pick" href="unit1_practice_pigskin.html"><h2>Homecoming Float</h2><p style="margin:0">Greek organizations building their Pigskin floats. Variables, graphs, summary measures, frequency tables, the normal curve and box plots.</p><span class="go">Open the exam &rarr;</span></a><p style="margin:10px 0 0;font-size:.92rem"><a href="unit1_workbook_pigskin.xlsx" download style="color:var(--pri);font-weight:600">Download the Excel workbook</a></p></div>
+<div class="card"><a class="pick" href="unit1_practice_gameday.html"><h2>Game Day at McLane</h2><p style="margin:0">Fans, concession lines and a football Saturday. Variables, graphs, summary measures, frequency tables, the normal curve and box plots.</p><span class="go">Open the exam &rarr;</span></a><p style="margin:10px 0 0;font-size:.92rem"><a href="unit1_workbook_gameday.xlsx" download style="color:var(--pri);font-weight:600">Download the Excel workbook</a></p></div>
+<div class="card"><a class="pick" href="unit1_practice_foodtruck.html"><h2>Food Truck Friday</h2><p style="margin:0">Orders, wait times and spice levels at a food truck park. Variables, graphs, summary measures, frequency tables, the normal curve and box plots.</p><span class="go">Open the exam &rarr;</span></a><p style="margin:10px 0 0;font-size:.92rem"><a href="unit1_workbook_foodtruck.xlsx" download style="color:var(--pri);font-weight:600">Download the Excel workbook</a></p></div>
+<div class="card"><a class="pick" href="unit1_practice_rec.html"><h2>Student Life Center</h2><p style="margin:0">Workouts, visits and fitness levels at the rec center. Variables, graphs, summary measures, frequency tables, the normal curve and box plots.</p><span class="go">Open the exam &rarr;</span></a><p style="margin:10px 0 0;font-size:.92rem"><a href="unit1_workbook_rec.xlsx" download style="color:var(--pri);font-weight:600">Download the Excel workbook</a></p></div>
+<p><a href="index.html" style="color:var(--pri);font-weight:600">&larr; Back to all practice exams</a></p>
+</main><footer>Practice resources. All numbers are made up for practice.</footer></body></html>
